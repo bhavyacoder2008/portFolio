@@ -5,6 +5,7 @@ import Typing from './Typing';
 import Projects from './Projects';
 import ssi from "../assets/projectimg/image1.png"
 import portfolio from "../assets/projectimg/image.png"
+import vortex from "../assets/projectimg/image2.png"
 
 const Background = ({pop , toggle}) => {
 
@@ -97,6 +98,12 @@ const Background = ({pop , toggle}) => {
     <div className='text-lg text-center md:text-3xl md:mt-12 mt-32 text-teal-500 font-bold underline'>Click On the Cards to visit The Sites</div>
     <div className='mt-24 grid md:grid-cols-[1fr_1fr] grid-cols-[1fr] gap-20 sm:gap-32 ' id='project'>
 
+            <div>
+                <Projects image={vortex} link={`https://vortex-blue-eight.vercel.app/`} description={{name : "Vortex",
+                desc : "A Social Media website where users can create an account, post their thoughts, like and comment on other posts. It is built using the MERN stack (MongoDB, Express.js, React.js, Node.js). It is a responsive website that works on all devices. It has a clean and modern design. It is easy to navigate and use. It's backend is hosted on render so first time loading may take some time.",
+                tech : "MERN Stack"
+            }}/>
+            </div>
         <div>
                     <Projects image={ssi} link={`https://bhavyacoder2008.github.io/SSI/#/`} description={{name : "Shine Scientific International",
             desc : "A website for a company that provides scientific equipment and services. It is built using React . It is a responsive website that works on all devices. It has a clean and modern design. It is easy to navigate and use. It has a contact form that allows users to get in touch with the company.",
@@ -108,6 +115,7 @@ const Background = ({pop , toggle}) => {
             desc : "A website that showcases my skills and projects as a web developer. It is built in React and Tailwind CSS. It is a responsive wesite that works on all devices.",
             tech : "Frontend"
         }}/>
+
         </div>
     </div>
     </div>
