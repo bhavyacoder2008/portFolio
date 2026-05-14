@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 const Copy = () => {
-
   const [copied, setCopied] = useState(false);
 
   const copy = () => {
@@ -15,7 +14,6 @@ const Copy = () => {
 
   return (
     <div className="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white/40 backdrop-blur-md rounded-xl p-4 shadow-md">
-
       <div className="text-center sm:text-left text-sky-900 font-semibold text-sm sm:text-lg">
         Reach me through E-Mail 📧 <br />
         <span className="font-bold tracking-wide">
@@ -29,7 +27,6 @@ const Copy = () => {
       >
         {copied ? "Copied ✔️" : "📋 Copy Email"}
       </button>
-
     </div>
   );
 };

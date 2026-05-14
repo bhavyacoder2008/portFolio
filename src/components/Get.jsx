@@ -1,5 +1,5 @@
-import React from 'react'
-import Copy from './Copy'
+import React from "react";
+import Copy from "./Copy";
 
 const Get = ({ clickFunction }) => {
   return (
@@ -11,9 +11,7 @@ const Get = ({ clickFunction }) => {
         className="w-full max-w-[600px] bg-[#212121] rounded-2xl shadow-2xl p-6 sm:p-10 transition-all duration-300 ease-out scale-95 opacity-0 animate-popup"
         onClick={(e) => e.stopPropagation()}
       >
-
         <div className="grid grid-cols-[1fr_auto] items-start">
-
           <h1 className="text-xl sm:text-4xl md:text-5xl font-semibold text-blue-800 text-center">
             Hello Buddy 👋
           </h1>
@@ -24,7 +22,6 @@ const Get = ({ clickFunction }) => {
           >
             &times;
           </div>
-
         </div>
 
         <p className="text-sm sm:text-xl md:text-2xl mt-6 sm:mt-8 text-[#f2f2f2] text-center">
@@ -34,10 +31,9 @@ const Get = ({ clickFunction }) => {
         <div className="mt-6 flex justify-center">
           <Copy />
         </div>
-
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Get
+export default Get;
