@@ -1,19 +1,24 @@
-import Background from "./components/Background";
-import { useState } from "react"
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Projects from "./components/Projects";
+import About from "./components/About";
+import Footer from "./components/Footer";
+import Contact from "./components/Contact";
 
-const App = () => {
-    const [pop, setPop] = useState(false);
-    function togglePopup(){
-        setPop(!pop)
-  };
-
-
+export default function App() {
   return (
     <>
-    <Background pop={pop} toggle={togglePopup} />
-    
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <Header />
+      <main id="main">
+        <Hero />
+        <Projects />
+        <About />
+        <Contact />
+      </main>
+      <Footer />
     </>
-  )
+  );
 }
-
-export default App
