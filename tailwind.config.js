@@ -6,7 +6,7 @@
         display: ["Bricolage Grotesque", "sans-serif"],
         body: ["Manrope", "sans-serif"],
       },
-      colors: { paper: "#F6F3EC", ink: "#20231F", accent: "#AF3E20" },
+      colors: { paper: "#faf3e7", ink: "#392b22", accent: "#a44326" },
     },
   },
   plugins: [],
