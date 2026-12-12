@@ -22,6 +22,6 @@ export const projects = [
     description:
       "A React website for Shine Scientific International, presenting equipment and services with a direct path to enquiries.",
     stack: ["React", "JavaScript", "CSS"],
-    url: "https://bhavyacoder2008.github.io/SSI/#/",
+    url: "https://shinescientificinternational.vercel.app/",
   },
 ];
